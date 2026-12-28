@@ -1,0 +1,40 @@
+import { Router } from 'express';
+import healthRoutes from './health.routes.js';
+import authRoutes from './auth.routes.js';
+import categoryRoutes from './category.routes.js';
+import skillRoutes from './skill.routes.js';
+import userRoutes from './user.routes.js';
+import discoveryRoutes from './discovery.routes.js';
+import exchangeRoutes from './exchange.routes.js';
+import notificationRoutes from './notification.routes.js';
+import chatRoutes from './chat.routes.js';
+import safetyRoutes from './safety.routes.js';
+import sessionRoutes from './session.routes.js';
+import reviewRoutes from './review.routes.js';
+import rewardRoutes from './reward.routes.js';
+import paidServiceRoutes from './paidService.routes.js';
+import bookingRoutes from './booking.routes.js';
+import paymentRoutes from './payment.routes.js';
+import adminRoutes from './admin.routes.js';
+
+const router = Router();
+
+router.use('/health', healthRoutes);
+router.use('/auth', authRoutes);
+router.use('/categories', categoryRoutes);
+router.use('/skills', skillRoutes);
+router.use('/users', userRoutes);
+router.use('/discovery', discoveryRoutes);
+router.use('/exchanges', exchangeRoutes);
+router.use('/notifications', notificationRoutes);
+router.use('/chat', chatRoutes);
+router.use('/safety', safetyRoutes);
+router.use('/sessions', sessionRoutes);
+router.use('/reviews', reviewRoutes);
+router.use('/rewards', rewardRoutes);
+router.use('/services', paidServiceRoutes);
+router.use('/bookings', bookingRoutes);
+router.use('/payments', paymentRoutes);
+router.use('/admin', adminRoutes);
+
+export default router;
